@@ -4,21 +4,38 @@ CPU-only proof of concept: a tiny causal vision transformer emits an action, rec
 
 一个可跑在 CPU 上的独立参考实现：让小型视觉 Transformer 先输出动作，再把模拟器因该动作放出的画面接入原来的解码缓存。不是 Skydive 的内部实现，不依赖任何商业 API，不控制真实桌面。
 
-## 《让画面插个话》：1 分 45 秒看懂这个实验
+## V1 视频：《让画面插个话》
 
 [![《让画面插个话》视频封面，点击下载 MP4](docs/interject-cover.jpg)](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4)
 
-[下载介绍视频（MP4）](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4) · 普通话旁白，内嵌字幕。
+[下载介绍视频（MP4）](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4) · 普通话旁白，内嵌字幕。这段视频介绍 V1 单帧验证及后续设想，V2 的数据见下文。
 
 ## 从文字插话到视觉插话
 
 这个猜想来自旧仓库 [Interject（插话）](https://github.com/ahao0150/interject)（[中文说明](https://github.com/ahao0150/interject/blob/master/README.zh-CN.md)）。旧原型让用户在模型还在写的时候提交一段文字，等到句子边界再追加到当前解码序列，复用已计算的 KV 前缀。
 
-新实验换掉的是输入：模型先输出动作，模拟器再送来动作后的画面。我们想验证的是，能不能沿着同一条解码序列接收新视觉信息，并据此改变下一步动作。小模型在合成任务上做到了；连续视频、真实桌面与延迟收益还没有验证。
+新实验换掉的是输入：模型先输出动作，模拟器再送来动作后的画面。我们想验证的是，能不能沿着同一条解码序列接收新视觉信息，并据此改变下一步动作。V1 在合成任务上做到了；后续 V2 验证了独立合成帧流和感应器，两个版本都没有验证真实桌面或延迟收益。
 
 *This builds on [Interject](https://github.com/ahao0150/interject), a text interruption prototype that appends input during generation while reusing the cached prefix. This benchmark tests action-conditioned visual input instead of user text.*
 
-## Run
+## V2：连续全帧＋独立感应器
+
+[查看 V2 的代码、权重、逐步日志和复现说明](experiments/continuous-vision-sensor/)
+
+V1 在模型输出动作后才注入一张模拟反馈图。V2 由两条独立的时钟线程持续产生图像和感应器读数。所有到达的帧与读数陆续追加到同一条 KV；模型按短时间片更新任务状态，两次动作之间不清空缓存。
+
+| V2 对照 | 结果 |
+| --- | --- |
+| 全帧＋感应器（16 条流，目标采样 5 FPS） | 32/32 次动作正确 |
+| 抹去历史闪灯，只保留动作提示（离线） | 16/32 次正确 |
+| 动作提示帧与感应器相同，只交换先后闪灯 | 8/8 对在实时回放中改变首个动作 |
+| 仅翻转感应器读数（离线） | 32/32 次动作翻转 |
+
+这是专门训练的 CPU 小模型和合成任务。它验证了跨帧信息与感应器共同影响动作，没有验证真实桌面、通用模型效果或提速，也不是 Skydive 的实现。
+
+## V1：动作后单帧注入
+
+### Run
 
 Python 3.10–3.12。使用 PyTorch 2.6 CPU、NumPy、Pillow：
 
@@ -32,7 +49,7 @@ python demo.py --steps 300 --trials 20 --out run
 
 训练数据和评估画面由不同随机种子生成。训练只教模型这项合成任务，不能把结果外推到预训练 VLM 或真实 UI。
 
-## What is tested
+### What is tested
 
 1. 模拟器提前绘好初始帧和两张可能的结果帧。模型用初始帧做前缀，然后贪心输出 `OPEN`。没有这个动作，模拟器不会释放结果帧。
 2. 同一前缀在动作输出后才配对验证左右两种结果。只有像素进入视觉编码器；左右标签不拼进模型输入。48×32 画面经 8×8 patch 投影成 24 个视觉块。
@@ -46,7 +63,7 @@ python demo.py --steps 300 --trials 20 --out run
 
 边界：该实验只证明 **同一解码序列在动作 token 边界继续接收视觉，再生成动作**。没有测试正在执行的单个 GPU 解码 kernel 能否中断，也不证明持续视频吞吐、多人分叉、通用桌面能力或任何加速倍数。
 
-## 云端 CPU 实测
+### V1 云端 CPU 实测
 
 Python 3.12 / PyTorch 2.6.0+cpu / NumPy 2.3.5 / Pillow 13.0.0。模型 54,822 参数。20 个相同前缀，各配对测试左右两种反馈，记录如下：
 

@@ -1,0 +1,45 @@
+{
+  "live_cases": 16,
+  "target_actions": 32,
+  "frame_injected": 128,
+  "sensor_injected": 32,
+  "on_nominal_tick": {
+    "frame": 128,
+    "sensor": 32
+  },
+  "action_correct_at_gate_against_original": {
+    "wall_clock": 32,
+    "live": 32,
+    "swap_frames": 0,
+    "flip_sensor": 0,
+    "drop_sensor": 0,
+    "latest_gate": 16,
+    "drop_cue": 0
+  },
+  "total_clicks": {
+    "wall_clock": 32,
+    "live": 32,
+    "swap_frames": 32,
+    "flip_sensor": 32,
+    "drop_sensor": 0,
+    "latest_gate": 32,
+    "drop_cue": 0
+  },
+  "extra_clicks_outside_gate": {
+    "wall_clock": 0,
+    "live": 0,
+    "swap_frames": 0,
+    "flip_sensor": 0,
+    "drop_sensor": 0,
+    "latest_gate": 0,
+    "drop_cue": 0
+  },
+  "live_identical_gate_swapped_history_pairs": 8,
+  "live_first_action_flip_on_history_swap": 8,
+  "offline_flip_on_history_swap": 32,
+  "offline_flip_on_sensor_flip": 32,
+  "traces_first_action_tick_before_last_frame": 16,
+  "max_logit_delta": 2.9802322387695312e-06,
+  "median_ready_to_tick_ms": 48.96130750000793,
+  "median_gate_capture_to_scheduled_output_ms": 50.93681449997689
+}

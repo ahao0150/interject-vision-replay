@@ -1,0 +1,7762 @@
+[
+  {
+    "case": 0,
+    "seed": 1300550000,
+    "sides": [
+      0,
+      0
+    ],
+    "sensor": [
+      -1,
+      -1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05009139699998855,
+        "emission_s": 0.05089901199997371,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0038738699999782966,
+            "arrived_s": 0.0001299139999844101,
+            "sha256": "d5223ad4e842757f66b2c6170018bd26359374d92877ffbc329d0ffb25dc0adc",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15010317599998757,
+        "emission_s": 0.15105097399998613,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.25009826399997337,
+        "emission_s": 0.2508105209999769,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20088653399997725,
+            "arrived_s": 0.20011679599997478,
+            "sha256": "d635a99590735f889ca162e4d6b6d69be7c8861291b91904845cc2688dd7c9fc",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.35012967000000117,
+        "emission_s": 0.35444633099999123,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.30439939599997956,
+            "arrived_s": 0.3001397109999857,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45009356099998854,
+        "emission_s": 0.45076038499999527,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4008000909999794,
+            "arrived_s": 0.40010499599998184,
+            "sha256": "0f753d90cf9154d1891476db0fc4f05e398afbfecb478a6d2b6b9b43ab8d5c3c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5500960189999944,
+        "emission_s": 0.5512093059999756,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501047839999785,
+        "emission_s": 0.6516044179999767,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009063459999879,
+            "arrived_s": 0.6001090299999987,
+            "sha256": "2af5aec6f1593b7f22c74905be253c6e68c8b4f48119988db295235b036c256b",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500986719999787,
+        "emission_s": 0.7520200689999967,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501278429999957,
+        "emission_s": 0.8507830599999977,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8014252219999776,
+            "arrived_s": 0.8001138969999886,
+            "sha256": "dbc209b6881d9c041ac7c868b5b12bbb6de070fd366ae59a4186876f170e1cb0",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501016939999829,
+        "emission_s": 0.9509581469999944,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501065829999732,
+        "emission_s": 1.0507557289999738,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.000852469999984,
+            "arrived_s": 1.0000958489999903,
+            "sha256": "a5679be8cebfc675d632cc802eecac10e2f3bc25813683293ca88f61fc006549",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1500833139999997,
+        "emission_s": 1.1508168479999767,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.1006214019999732,
+            "arrived_s": 1.100115465999977,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2500937909999834,
+        "emission_s": 1.250980487999982,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2009797209999817,
+            "arrived_s": 1.2000928579999766,
+            "sha256": "beb3ca429a219e314fdf0bd277dc32f02811d30ee38ed0fc9cc14ac6d90528be",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.35241105099999,
+        "emission_s": 1.3575427689999913,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4500896489999775,
+        "emission_s": 1.4507821529999774,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4020914019999964,
+            "arrived_s": 1.4001175009999827,
+            "sha256": "cea73a4a3b3b6ea1246ae80548a1e7f8c15a4966791d38e93aa5959736e73942",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501012529999798,
+        "emission_s": 1.5507505429999924,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 5.364418029785156e-07
+  },
+  {
+    "case": 1,
+    "seed": 1300550000,
+    "sides": [
+      1,
+      0
+    ],
+    "sensor": [
+      -1,
+      -1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05010061400000154,
+        "emission_s": 0.05082231099999035,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0016926520000026812,
+            "arrived_s": 0.00010439099997938683,
+            "sha256": "d5223ad4e842757f66b2c6170018bd26359374d92877ffbc329d0ffb25dc0adc",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.1500969069999769,
+        "emission_s": 0.15078770299999178,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.25009554599998296,
+        "emission_s": 0.2509079269999859,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2010678389999896,
+            "arrived_s": 0.20014248600000428,
+            "sha256": "0f753d90cf9154d1891476db0fc4f05e398afbfecb478a6d2b6b9b43ab8d5c3c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.35010500100000286,
+        "emission_s": 0.35093440299999656,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.30167314399997736,
+            "arrived_s": 0.30010810899997864,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45009579199998484,
+        "emission_s": 0.4514198370000031,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.40136502299998256,
+            "arrived_s": 0.4001153319999844,
+            "sha256": "d635a99590735f889ca162e4d6b6d69be7c8861291b91904845cc2688dd7c9fc",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5500985199999775,
+        "emission_s": 0.5510065189999978,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501079749999974,
+        "emission_s": 0.6507929939999997,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009609569999839,
+            "arrived_s": 0.6001372659999902,
+            "sha256": "2af5aec6f1593b7f22c74905be253c6e68c8b4f48119988db295235b036c256b",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500771830000019,
+        "emission_s": 0.7508598199999881,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501113920000023,
+        "emission_s": 0.850912859999994,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8009130019999873,
+            "arrived_s": 0.8000971599999787,
+            "sha256": "dbc209b6881d9c041ac7c868b5b12bbb6de070fd366ae59a4186876f170e1cb0",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501141060000009,
+        "emission_s": 0.951033381000002,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501073589999805,
+        "emission_s": 1.05079237999999,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0010304959999985,
+            "arrived_s": 1.0000970159999838,
+            "sha256": "a5679be8cebfc675d632cc802eecac10e2f3bc25813683293ca88f61fc006549",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1500822099999937,
+        "emission_s": 1.1506884699999773,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.100515664999989,
+            "arrived_s": 1.1000981469999829,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501829889999954,
+        "emission_s": 1.2509971739999912,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2007474159999845,
+            "arrived_s": 1.2000957489999848,
+            "sha256": "beb3ca429a219e314fdf0bd277dc32f02811d30ee38ed0fc9cc14ac6d90528be",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501009029999977,
+        "emission_s": 1.3507501549999859,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4500772899999959,
+        "emission_s": 1.450696827999991,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4008265559999984,
+            "arrived_s": 1.4001068609999834,
+            "sha256": "cea73a4a3b3b6ea1246ae80548a1e7f8c15a4966791d38e93aa5959736e73942",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501007839999943,
+        "emission_s": 1.5513954850000005,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 1.9073486328125e-06
+  },
+  {
+    "case": 2,
+    "seed": 1300550001,
+    "sides": [
+      0,
+      1
+    ],
+    "sensor": [
+      -1,
+      -1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05010269699999981,
+        "emission_s": 0.05082453199997872,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0041394819999993615,
+            "arrived_s": 0.00044329899998274414,
+            "sha256": "386dfa940a8d291680be21cfe3676f416194d132838eab9fa9ee087d18f51f2d",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15009389699997655,
+        "emission_s": 0.15117695799997932,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10157684799997924,
+            "arrived_s": 0.10010957699998357,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.25010843799998383,
+        "emission_s": 0.2506860479999773,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2008848889999797,
+            "arrived_s": 0.20010706299999015,
+            "sha256": "8585ed520fe916fbbbbd25340d1aa596d6844b3470cd53fdf612affa99bed2da",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3500981749999994,
+        "emission_s": 0.35106872000000067,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45010908300000096,
+        "emission_s": 0.45085625899997694,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4008301209999843,
+            "arrived_s": 0.4001135569999974,
+            "sha256": "92960fcd9c55c2451d0a7250ec7dfa2aeeddd89e28f837c8fa867cb6f0a97a85",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5500942449999968,
+        "emission_s": 0.550667433000001,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501060739999787,
+        "emission_s": 0.6508035579999785,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6007610289999832,
+            "arrived_s": 0.6000827080000022,
+            "sha256": "27414761226ffaede2ce67b6e18b99e2722eb4d6a9fa89124669a3edf401c333",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501116549999836,
+        "emission_s": 0.7508473039999899,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8500960679999991,
+        "emission_s": 0.8508138369999756,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8009251649999953,
+            "arrived_s": 0.800133193999983,
+            "sha256": "f2d52a5cb9210996a5ede57df8511f18886e3ce85ce782ad75b9dafe51fecd3f",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.950080469999989,
+        "emission_s": 0.9506676139999968,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9006871590000003,
+            "arrived_s": 0.900116048000001,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.050105689999981,
+        "emission_s": 1.0508823809999797,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.000692258999976,
+            "arrived_s": 1.0000847459999989,
+            "sha256": "64df3ebb1f7fa1ef5270e56a83b400f56ab66a477d14bfa2d864ef40f63130a2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501184529999762,
+        "emission_s": 1.150845505999996,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2500947919999987,
+        "emission_s": 1.2509327819999783,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2007859949999897,
+            "arrived_s": 1.2000985669999977,
+            "sha256": "662bc175f7ee36c6b902bc36a7cf4a3e004ec1efa11ab245e9c50aa35b3195ed",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501540899999895,
+        "emission_s": 1.3508116849999965,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501179749999835,
+        "emission_s": 1.4510705589999873,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.400773934,
+            "arrived_s": 1.4000915509999743,
+            "sha256": "75d2dbc13e128f104e99dea87dd86f5261c3d8237faf45cd76f340938b907fa3",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501178379999772,
+        "emission_s": 1.550886448,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 4.76837158203125e-07
+  },
+  {
+    "case": 3,
+    "seed": 1300550001,
+    "sides": [
+      1,
+      1
+    ],
+    "sensor": [
+      -1,
+      -1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.050135081999997055,
+        "emission_s": 0.05089115900000252,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0019115780000049654,
+            "arrived_s": 0.0001195330000030026,
+            "sha256": "386dfa940a8d291680be21cfe3676f416194d132838eab9fa9ee087d18f51f2d",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15012247600000705,
+        "emission_s": 0.1509276879999959,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10120428700000161,
+            "arrived_s": 0.10012059799998951,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501346809999916,
+        "emission_s": 0.25079282400000125,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2211312889999988,
+            "arrived_s": 0.20010456200000704,
+            "sha256": "92960fcd9c55c2451d0a7250ec7dfa2aeeddd89e28f837c8fa867cb6f0a97a85",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.35044587199999455,
+        "emission_s": 0.3531517110000095,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45013141699999437,
+        "emission_s": 0.45074137699998573,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4011010010000007,
+            "arrived_s": 0.400112326999988,
+            "sha256": "8585ed520fe916fbbbbd25340d1aa596d6844b3470cd53fdf612affa99bed2da",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501259979999986,
+        "emission_s": 0.5507595789999868,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501396060000104,
+        "emission_s": 0.6510019870000008,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6008061839999925,
+            "arrived_s": 0.600114222000002,
+            "sha256": "27414761226ffaede2ce67b6e18b99e2722eb4d6a9fa89124669a3edf401c333",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501218779999874,
+        "emission_s": 0.7506550869999842,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8502227799999957,
+        "emission_s": 0.8507956819999833,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8011397869999826,
+            "arrived_s": 0.8001577729999951,
+            "sha256": "f2d52a5cb9210996a5ede57df8511f18886e3ce85ce782ad75b9dafe51fecd3f",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501148219999891,
+        "emission_s": 0.9507568679999849,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9005254999999863,
+            "arrived_s": 0.9001210380000089,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501145940000072,
+        "emission_s": 1.050744700999985,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0008918169999959,
+            "arrived_s": 1.000172880000008,
+            "sha256": "64df3ebb1f7fa1ef5270e56a83b400f56ab66a477d14bfa2d864ef40f63130a2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501303960000087,
+        "emission_s": 1.1509782230000098,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.250132973999996,
+        "emission_s": 1.2509602979999954,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2008037219999892,
+            "arrived_s": 1.2000995079999939,
+            "sha256": "662bc175f7ee36c6b902bc36a7cf4a3e004ec1efa11ab245e9c50aa35b3195ed",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501269070000035,
+        "emission_s": 1.3507418739999935,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501164099999926,
+        "emission_s": 1.4507140160000063,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4008835610000006,
+            "arrived_s": 1.4001265299999943,
+            "sha256": "75d2dbc13e128f104e99dea87dd86f5261c3d8237faf45cd76f340938b907fa3",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.550124961999984,
+        "emission_s": 1.5507093139999881,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 9.5367431640625e-07
+  },
+  {
+    "case": 4,
+    "seed": 1300550002,
+    "sides": [
+      0,
+      0
+    ],
+    "sensor": [
+      1,
+      -1
+    ],
+    "marks": [
+      3,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05008746400000064,
+        "emission_s": 0.05096893000001046,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.002197300000005953,
+            "arrived_s": 0.0001055749999920863,
+            "sha256": "23f21bea36f7037910c9bb1fa39491b5b72ce1e95bcb2f8d4ac4149d946916d0",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.1546160339999858,
+        "emission_s": 0.15586802600000738,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501258519999965,
+        "emission_s": 0.25157045299999936,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2021528690000025,
+            "arrived_s": 0.2004769250000038,
+            "sha256": "8068936c041d2c0fe23d662b19cfe968eb210b1a3e942c7b2529a3a645cb2d69",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.35010097099998916,
+        "emission_s": 0.35085257500000466,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.303755074999998,
+            "arrived_s": 0.3001447110000015,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500993739999899,
+        "emission_s": 0.45081778599998756,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4010313169999904,
+            "arrived_s": 0.4001618599999972,
+            "sha256": "caaeffcf04192ffaf8c2c715d8665d7b9a6027e9c0823a8746b5922fc6f1c0a7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5500957950000043,
+        "emission_s": 0.5509982689999902,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.650111915999986,
+        "emission_s": 0.6511858089999976,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6031353120000063,
+            "arrived_s": 0.6003497350000089,
+            "sha256": "927031aa4452e1f6d175eca05dafaf88948753eeb6c94d538d9029d1825dffa2",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500946289999888,
+        "emission_s": 0.7508832739999889,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501234180000097,
+        "emission_s": 0.8510244880000073,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8011895249999839,
+            "arrived_s": 0.8001215820000027,
+            "sha256": "a981077c8846fe0e809704de96340c4e56e1c68094a49adfda8ccf09609af755",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9500808380000194,
+        "emission_s": 0.9508732360000067,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9008017460000133,
+            "arrived_s": 0.9001293360000204,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501019650000103,
+        "emission_s": 1.050816234000024,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0011902449999752,
+            "arrived_s": 1.0000962180000101,
+            "sha256": "e3c26aff1d1f5390e9b051d9d12fffd6145c1c60430661cee899480edb632fa4",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1506073699999888,
+        "emission_s": 1.1512995769999748,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501165670000205,
+        "emission_s": 1.2514761319999934,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2014643190000243,
+            "arrived_s": 1.200141115000008,
+            "sha256": "42a920ba950e142d70e028f34c1fe931b7329d1970a17c9ccec950017c2642c7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3506490629999917,
+        "emission_s": 1.3515898439999887,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4500871569999845,
+        "emission_s": 1.4508507749999922,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4009193939999705,
+            "arrived_s": 1.400189447999992,
+            "sha256": "f518e1d02355bdbacb0996074f034f0401b07d2a1ca8e16e4815b3a2f313a282",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5500903390000076,
+        "emission_s": 1.5513266699999804,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 9.5367431640625e-07
+  },
+  {
+    "case": 5,
+    "seed": 1300550002,
+    "sides": [
+      1,
+      0
+    ],
+    "sensor": [
+      1,
+      -1
+    ],
+    "marks": [
+      3,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05050350100003698,
+        "emission_s": 0.051234447000013006,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0016686350000441053,
+            "arrived_s": 0.0001080690000208051,
+            "sha256": "23f21bea36f7037910c9bb1fa39491b5b72ce1e95bcb2f8d4ac4149d946916d0",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15010950700002468,
+        "emission_s": 0.1507693170000266,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501044580000098,
+        "emission_s": 0.2510917920000111,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20097154300003695,
+            "arrived_s": 0.2001196420000042,
+            "sha256": "caaeffcf04192ffaf8c2c715d8665d7b9a6027e9c0823a8746b5922fc6f1c0a7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3500945750000142,
+        "emission_s": 0.35083811100003004,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.3011013310000408,
+            "arrived_s": 0.3001168710000002,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500937050000289,
+        "emission_s": 0.4507978460000004,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.400834873000008,
+            "arrived_s": 0.4001066280000032,
+            "sha256": "8068936c041d2c0fe23d662b19cfe968eb210b1a3e942c7b2529a3a645cb2d69",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5500969650000229,
+        "emission_s": 0.5508278750000386,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6500972520000232,
+        "emission_s": 0.6509697550000055,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009663060000321,
+            "arrived_s": 0.600112920000015,
+            "sha256": "927031aa4452e1f6d175eca05dafaf88948753eeb6c94d538d9029d1825dffa2",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500953450000338,
+        "emission_s": 0.7508340969999949,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8502273310000419,
+        "emission_s": 0.8533834120000279,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8025283860000059,
+            "arrived_s": 0.8001149770000211,
+            "sha256": "a981077c8846fe0e809704de96340c4e56e1c68094a49adfda8ccf09609af755",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9503209000000084,
+        "emission_s": 0.9522924130000092,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9004825190000361,
+            "arrived_s": 0.9001174500000388,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0500937820000331,
+        "emission_s": 1.0508350770000447,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0013634270000011,
+            "arrived_s": 1.0001469710000492,
+            "sha256": "e3c26aff1d1f5390e9b051d9d12fffd6145c1c60430661cee899480edb632fa4",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1500893259999998,
+        "emission_s": 1.151174334000018,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501032970000097,
+        "emission_s": 1.2510320240000397,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2008084360000453,
+            "arrived_s": 1.2001031340000168,
+            "sha256": "42a920ba950e142d70e028f34c1fe931b7329d1970a17c9ccec950017c2642c7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3509723460000487,
+        "emission_s": 1.3516070730000251,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.450091991000022,
+        "emission_s": 1.450821091000023,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4008597790000294,
+            "arrived_s": 1.4001151080000227,
+            "sha256": "f518e1d02355bdbacb0996074f034f0401b07d2a1ca8e16e4815b3a2f313a282",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5500881610000192,
+        "emission_s": 1.5507396670000162,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 1.430511474609375e-06
+  },
+  {
+    "case": 6,
+    "seed": 1300550003,
+    "sides": [
+      0,
+      1
+    ],
+    "sensor": [
+      1,
+      -1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05009742800001504,
+        "emission_s": 0.05075322699997287,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0018880889999763895,
+            "arrived_s": 0.00010796999998774481,
+            "sha256": "e97ddaea72e933048e9fb149c3c08a5443a57437211d3029b4c91a6de6ea5a24",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.1501054500000123,
+        "emission_s": 0.1508243499999935,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501072210000075,
+        "emission_s": 0.2512974040000131,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2011999370000126,
+            "arrived_s": 0.20018199999998387,
+            "sha256": "655b74ff05ad7f454c3f1e083e3c891c24dff2dd8ff75dff48d126326133a918",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3500957640000024,
+        "emission_s": 0.35099858899997116,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.3014472400000159,
+            "arrived_s": 0.3001322229999914,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500981460000162,
+        "emission_s": 0.4508328740000138,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.40110683699998617,
+            "arrived_s": 0.4001096640000128,
+            "sha256": "6e75ccaffd2e5f3e06dc4a6d3517ced6530db70be283f4fcc1aa3bb3476f4da8",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.550101939000001,
+        "emission_s": 0.5511043610000002,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501224470000011,
+        "emission_s": 0.650857115000008,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6007773100000122,
+            "arrived_s": 0.6001212019999684,
+            "sha256": "0300a387181a54624a20975ca4a404c61bf08f715027c5fc527f05ef1139e312",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500951419999637,
+        "emission_s": 0.7508242239999845,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501047959999823,
+        "emission_s": 0.8509399220000091,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8009175729999924,
+            "arrived_s": 0.8001416139999833,
+            "sha256": "ce7d46a0b2a689c86a3d26ead940382c94c5bf6bccdb860206ae62f50e03eb67",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9500997380000058,
+        "emission_s": 0.9508381449999774,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0500961340000003,
+        "emission_s": 1.0509857689999649,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.000897712999972,
+            "arrived_s": 1.0001344869999684,
+            "sha256": "00bb700999a9eecf5737a86569d385e3d79f49b4fa40a58f293064aaa0c3314c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501009169999747,
+        "emission_s": 1.1510305769999718,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.100608765000004,
+            "arrived_s": 1.100109391999979,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2522396219999905,
+        "emission_s": 1.2701097510000068,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2007467519999864,
+            "arrived_s": 1.2001182820000054,
+            "sha256": "44e81670914c5c1d71f6f6567f32bf8ababd21df65c72f26467aeeb125f76e96",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501335779999977,
+        "emission_s": 1.3509820780000155,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501127620000034,
+        "emission_s": 1.4512125779999678,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.402221843999996,
+            "arrived_s": 1.4001889510000183,
+            "sha256": "f9ca8ba4200b187921d5267ecb034464df267fd171b2988fc50e6193dcad83b7",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.550100169000018,
+        "emission_s": 1.5510160679999672,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 8.791685104370117e-07
+  },
+  {
+    "case": 7,
+    "seed": 1300550003,
+    "sides": [
+      1,
+      1
+    ],
+    "sensor": [
+      1,
+      -1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05009428700003582,
+        "emission_s": 0.05110738000001902,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0018018400000414658,
+            "arrived_s": 0.0001165400000218142,
+            "sha256": "e97ddaea72e933048e9fb149c3c08a5443a57437211d3029b4c91a6de6ea5a24",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15009709100002055,
+        "emission_s": 0.15122924100001,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.25009387700004027,
+        "emission_s": 0.25114257500001713,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20104934500000127,
+            "arrived_s": 0.2001102430000401,
+            "sha256": "6e75ccaffd2e5f3e06dc4a6d3517ced6530db70be283f4fcc1aa3bb3476f4da8",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3500875459999975,
+        "emission_s": 0.3510866350000015,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.30281739800000196,
+            "arrived_s": 0.30010606100000814,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45008940200000325,
+        "emission_s": 0.45142359999999826,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.400900264000029,
+            "arrived_s": 0.4001009250000038,
+            "sha256": "655b74ff05ad7f454c3f1e083e3c891c24dff2dd8ff75dff48d126326133a918",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5513236419999998,
+        "emission_s": 0.552665659000013,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6500930270000254,
+        "emission_s": 0.6511435190000157,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009187690000317,
+            "arrived_s": 0.6001009180000096,
+            "sha256": "0300a387181a54624a20975ca4a404c61bf08f715027c5fc527f05ef1139e312",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501027110000109,
+        "emission_s": 0.7512302190000355,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8502873760000398,
+        "emission_s": 0.8514540500000294,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8015178320000018,
+            "arrived_s": 0.8002140760000316,
+            "sha256": "ce7d46a0b2a689c86a3d26ead940382c94c5bf6bccdb860206ae62f50e03eb67",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9503707769999892,
+        "emission_s": 0.9519553769999902,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501825160000067,
+        "emission_s": 1.0514537070000074,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0017707510000378,
+            "arrived_s": 1.0003391230000034,
+            "sha256": "00bb700999a9eecf5737a86569d385e3d79f49b4fa40a58f293064aaa0c3314c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.150119544000006,
+        "emission_s": 1.1514093559999878,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.1012262410000062,
+            "arrived_s": 1.1002343270000097,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2503771739999934,
+        "emission_s": 1.252604787999985,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2020971240000335,
+            "arrived_s": 1.20032157899999,
+            "sha256": "44e81670914c5c1d71f6f6567f32bf8ababd21df65c72f26467aeeb125f76e96",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501328550000267,
+        "emission_s": 1.3512109840000335,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501190510000015,
+        "emission_s": 1.4510764800000402,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4010020919999988,
+            "arrived_s": 1.400120214000026,
+            "sha256": "f9ca8ba4200b187921d5267ecb034464df267fd171b2988fc50e6193dcad83b7",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501057050000213,
+        "emission_s": 1.551238756000032,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 1.430511474609375e-06
+  },
+  {
+    "case": 8,
+    "seed": 1300550004,
+    "sides": [
+      0,
+      0
+    ],
+    "sensor": [
+      -1,
+      1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.050101449000010234,
+        "emission_s": 0.05065201200000047,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0012182529999904546,
+            "arrived_s": 9.935799999993833e-05,
+            "sha256": "b4c8a40f5f61c0ea2198973c291dc09fe1061166ff970d9d86bcf3297b319776",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15012157900002876,
+        "emission_s": 0.15085397699999703,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10100539000001163,
+            "arrived_s": 0.10011514199999283,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2500967469999864,
+        "emission_s": 0.2507187240000235,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20080489299999726,
+            "arrived_s": 0.2001005850000297,
+            "sha256": "c07b4fa9310c5c54677a77e20fc78bf94e0fe3d824bc77039f201f2f342930ee",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501184510000144,
+        "emission_s": 0.3511305719999882,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45010651500001586,
+        "emission_s": 0.45087776500002974,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4008294729999875,
+            "arrived_s": 0.400116421000007,
+            "sha256": "a1309041911d78cc61f8d1f601ff32538d757184c2c617e1f101083ffcdb4850",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501349799999957,
+        "emission_s": 0.5513378160000002,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501120130000118,
+        "emission_s": 0.6515066840000259,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6011751880000133,
+            "arrived_s": 0.6001335320000294,
+            "sha256": "a2010707dc492ff114bae75299a1152ce60b5cc309af8e6de29cadae36f07e5d",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501054119999822,
+        "emission_s": 0.7506172789999823,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501115220000202,
+        "emission_s": 0.8507404499999893,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8008831540000187,
+            "arrived_s": 0.8001158669999882,
+            "sha256": "e56d413c0d9af62c71583039cc5f3089962c01a85b38b6c27d97eac5c5e39b41",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9500993430000335,
+        "emission_s": 0.9507475870000235,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9005501529999833,
+            "arrived_s": 0.9001229410000064,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0502420860000257,
+        "emission_s": 1.050843375999989,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0007973689999972,
+            "arrived_s": 1.0001023749999831,
+            "sha256": "445a9ae14d014320e4ca404c8ea0dc8ea10da9bf52c72e7b733a23416c9bbfb2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501181030000112,
+        "emission_s": 1.1509716869999806,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2500978749999945,
+        "emission_s": 1.2507782550000002,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2008282959999974,
+            "arrived_s": 1.2001348530000087,
+            "sha256": "a955f2fc07ff44b8debb448b919c5eb153739bcd281c0616e1d339e816cf3364",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501012639999885,
+        "emission_s": 1.350804212000014,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.450088008000023,
+        "emission_s": 1.4506582500000036,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.40076652099998,
+            "arrived_s": 1.400127193000003,
+            "sha256": "ddbf2b296cfcd367cce7d5551d2dde4c00c8eeda9e24e3c10f074a3b90481e0f",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501012670000023,
+        "emission_s": 1.5507981050000126,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 9.5367431640625e-07
+  },
+  {
+    "case": 9,
+    "seed": 1300550004,
+    "sides": [
+      1,
+      0
+    ],
+    "sensor": [
+      -1,
+      1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.050099245000012615,
+        "emission_s": 0.050738087000013365,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0014791780000109611,
+            "arrived_s": 0.00010366399999384157,
+            "sha256": "b4c8a40f5f61c0ea2198973c291dc09fe1061166ff970d9d86bcf3297b319776",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15010649900000317,
+        "emission_s": 0.15067401400000335,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10170935299998973,
+            "arrived_s": 0.10010200700003224,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501042289999873,
+        "emission_s": 0.2509377650000033,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2022718320000081,
+            "arrived_s": 0.20032963099998824,
+            "sha256": "a1309041911d78cc61f8d1f601ff32538d757184c2c617e1f101083ffcdb4850",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501054820000036,
+        "emission_s": 0.3508678190000296,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45010660600001984,
+        "emission_s": 0.4512080740000215,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.40103371800000787,
+            "arrived_s": 0.40010368299999755,
+            "sha256": "c07b4fa9310c5c54677a77e20fc78bf94e0fe3d824bc77039f201f2f342930ee",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501113800000326,
+        "emission_s": 0.5508187899999939,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501080070000285,
+        "emission_s": 0.6508109119999972,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6011219370000163,
+            "arrived_s": 0.6001343099999872,
+            "sha256": "a2010707dc492ff114bae75299a1152ce60b5cc309af8e6de29cadae36f07e5d",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7500981480000064,
+        "emission_s": 0.7508902150000267,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.85010367000001,
+        "emission_s": 0.8509144619999915,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.800914449000004,
+            "arrived_s": 0.8000955150000095,
+            "sha256": "e56d413c0d9af62c71583039cc5f3089962c01a85b38b6c27d97eac5c5e39b41",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501033380000194,
+        "emission_s": 0.9509254989999931,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.901726439000015,
+            "arrived_s": 0.9001078150000126,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.050136627000029,
+        "emission_s": 1.0509474350000119,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0011796599999911,
+            "arrived_s": 1.0003486200000111,
+            "sha256": "445a9ae14d014320e4ca404c8ea0dc8ea10da9bf52c72e7b733a23416c9bbfb2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1500915080000027,
+        "emission_s": 1.1509456649999947,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2502254810000295,
+        "emission_s": 1.2515388319999943,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2008659100000045,
+            "arrived_s": 1.2001095720000308,
+            "sha256": "a955f2fc07ff44b8debb448b919c5eb153739bcd281c0616e1d339e816cf3364",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501140160000205,
+        "emission_s": 1.3511671119999846,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501152999999931,
+        "emission_s": 1.4519158020000305,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4012138429999936,
+            "arrived_s": 1.400112809999996,
+            "sha256": "ddbf2b296cfcd367cce7d5551d2dde4c00c8eeda9e24e3c10f074a3b90481e0f",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501078380000308,
+        "emission_s": 1.5508668329999864,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 5.960464477539062e-07
+  },
+  {
+    "case": 10,
+    "seed": 1300550005,
+    "sides": [
+      0,
+      1
+    ],
+    "sensor": [
+      -1,
+      1
+    ],
+    "marks": [
+      3,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05009792099997412,
+        "emission_s": 0.050886736999984805,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0035010820000138665,
+            "arrived_s": 0.00013422799997897528,
+            "sha256": "a7a4c1126c6a622322d0c788af3a15b9a6e9ddbc03343c4d1741a280add131bf",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15009592999996357,
+        "emission_s": 0.15090495499998724,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2500919279999607,
+        "emission_s": 0.25080627099998765,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20098266100001183,
+            "arrived_s": 0.20011977100000422,
+            "sha256": "7fc9248643b956f3b5c2703f1f79fb363a806a6152ef32dca7e5b85b4496d8b8",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.35010692200000904,
+        "emission_s": 0.35090551999996933,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.301755619000005,
+            "arrived_s": 0.3001065349999976,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45009497799998144,
+        "emission_s": 0.45107799199996634,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.401311647,
+            "arrived_s": 0.400098684999989,
+            "sha256": "ca6f374170b7c3cd323d65b4c6b7c7c76a2fe7a93193bd498df02b21b363d5ac",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501514779999752,
+        "emission_s": 0.5515818569999738,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6500972789999651,
+        "emission_s": 0.6510568509999644,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6010475189999624,
+            "arrived_s": 0.6001169470000036,
+            "sha256": "7d796f2661a1a8a7d3d98237799888ef79545f2391820caf6a66e4241d5a934a",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7502548809999894,
+        "emission_s": 0.7515333530000134,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8512128699999835,
+        "emission_s": 0.8520787759999848,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8016279919999647,
+            "arrived_s": 0.8001351539999746,
+            "sha256": "2ed366cec7a2026f5e1341c305a30191d5a14353e3ae1388edbcab85a5fd5cb2",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501205949999871,
+        "emission_s": 0.9513991819999887,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9008884159999866,
+            "arrived_s": 0.9001209489999837,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501034289999893,
+        "emission_s": 1.0513723459999937,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0021307889999775,
+            "arrived_s": 1.00011729900001,
+            "sha256": "f6da246ccc7da5f299e763df7997b1396bcca4843d0b7d694b9b9e7434269726",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1502389119999634,
+        "emission_s": 1.1516615849999994,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501096139999959,
+        "emission_s": 1.2512594909999848,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2010181640000042,
+            "arrived_s": 1.2001286070000106,
+            "sha256": "19f3bfd6e5485fa479f3c7497cad0e0cb28f0d6dd6896c6bdd2e16b0a24b622f",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501113030000056,
+        "emission_s": 1.3512506659999985,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501071130000014,
+        "emission_s": 1.4515162399999895,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.400973295999961,
+            "arrived_s": 1.4001284909999754,
+            "sha256": "65b18c348cc22fabde6e558b7e68e80241583390ece9cc83ed3e9d028523f79a",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501147749999973,
+        "emission_s": 1.5511842899999806,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 9.5367431640625e-07
+  },
+  {
+    "case": 11,
+    "seed": 1300550005,
+    "sides": [
+      1,
+      1
+    ],
+    "sensor": [
+      -1,
+      1
+    ],
+    "marks": [
+      3,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05011230200000227,
+        "emission_s": 0.05153628400000798,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0019729719999759254,
+            "arrived_s": 0.00023750999997673716,
+            "sha256": "a7a4c1126c6a622322d0c788af3a15b9a6e9ddbc03343c4d1741a280add131bf",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15010772599998745,
+        "emission_s": 0.15157351099998095,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2500973799999997,
+        "emission_s": 0.25105902199999264,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.2009819350000157,
+            "arrived_s": 0.2001133509999704,
+            "sha256": "ca6f374170b7c3cd323d65b4c6b7c7c76a2fe7a93193bd498df02b21b363d5ac",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501091979999842,
+        "emission_s": 0.35159605699999474,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.30114355000000614,
+            "arrived_s": 0.30010698000000957,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500949609999907,
+        "emission_s": 0.4510336430000166,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.40284080800000766,
+            "arrived_s": 0.4001063929999873,
+            "sha256": "7fc9248643b956f3b5c2703f1f79fb363a806a6152ef32dca7e5b85b4496d8b8",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5529407889999902,
+        "emission_s": 0.5536210359999814,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501353250000079,
+        "emission_s": 0.6507737790000192,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009033830000021,
+            "arrived_s": 0.6001146309999967,
+            "sha256": "7d796f2661a1a8a7d3d98237799888ef79545f2391820caf6a66e4241d5a934a",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501243830000135,
+        "emission_s": 0.7507711829999835,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501198700000145,
+        "emission_s": 0.8508567690000177,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8011486190000028,
+            "arrived_s": 0.8001000730000101,
+            "sha256": "2ed366cec7a2026f5e1341c305a30191d5a14353e3ae1388edbcab85a5fd5cb2",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9500967199999764,
+        "emission_s": 0.9509270479999827,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.901351410000018,
+            "arrived_s": 0.9001637580000192,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501181149999752,
+        "emission_s": 1.0510384099999897,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0011913689999687,
+            "arrived_s": 1.0001156320000177,
+            "sha256": "f6da246ccc7da5f299e763df7997b1396bcca4843d0b7d694b9b9e7434269726",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.150119410000002,
+        "emission_s": 1.150972104999994,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501124930000174,
+        "emission_s": 1.2521089740000093,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2013161979999722,
+            "arrived_s": 1.2001223379999715,
+            "sha256": "19f3bfd6e5485fa479f3c7497cad0e0cb28f0d6dd6896c6bdd2e16b0a24b622f",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.350131265000016,
+        "emission_s": 1.3509712129999798,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501083320000134,
+        "emission_s": 1.4536304700000073,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.408463241999982,
+            "arrived_s": 1.4020143029999872,
+            "sha256": "65b18c348cc22fabde6e558b7e68e80241583390ece9cc83ed3e9d028523f79a",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.551064949000022,
+        "emission_s": 1.5517735010000138,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 1.7881393432617188e-06
+  },
+  {
+    "case": 12,
+    "seed": 1300550006,
+    "sides": [
+      0,
+      0
+    ],
+    "sensor": [
+      1,
+      1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05012533199999325,
+        "emission_s": 0.051598530000035225,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.0047763919999965765,
+            "arrived_s": 0.00011071300002640783,
+            "sha256": "5e4cae639b2c81e933dd982722d819fd74797c17275038e47eae1c96331fe72e",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15218144499999653,
+        "emission_s": 0.15811319400000912,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501233320000438,
+        "emission_s": 0.2526007410000375,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20472633299999643,
+            "arrived_s": 0.20016394000003856,
+            "sha256": "e72ed2cfd549e74d5e25ebc575f14392ef51be7fb39a546f60440fc503f4d3b2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501233410000282,
+        "emission_s": 0.35081834200002504,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.3022777780000183,
+            "arrived_s": 0.30011590899999874,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45012624800000367,
+        "emission_s": 0.4510038889999919,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.403112249000003,
+            "arrived_s": 0.4001040020000346,
+            "sha256": "853a98e7781e98c24a0a3df8707cc8987867f9c7b2025be00cd5ac6ab4fcd8ba",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501244900000302,
+        "emission_s": 0.5510877350000101,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501126390000422,
+        "emission_s": 0.6512774100000343,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6011891809999952,
+            "arrived_s": 0.6001251690000231,
+            "sha256": "74c49ca522df6f9340467306dcf11aa703b9e1c31b1d0dafc1ac11a85f6a6265",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7505102730000317,
+        "emission_s": 0.7538627250000332,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8534574930000076,
+        "emission_s": 0.8542488159999948,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8035854060000247,
+            "arrived_s": 0.8002386310000134,
+            "sha256": "59fda778bdaff23b8357e6da62fc97673ed3b271702da0b577fd1317dce3544e",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.950119227000016,
+        "emission_s": 0.9515605150000397,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501193950000243,
+        "emission_s": 1.0509910640000157,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0013051630000405,
+            "arrived_s": 1.000171033000015,
+            "sha256": "a1fe82f73dde5287a926ce66ac0da278ae1acc7dba60d77ece85a14426b98f4a",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501903300000436,
+        "emission_s": 1.1515095789999918,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.1010551330000453,
+            "arrived_s": 1.1002790430000005,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501362330000347,
+        "emission_s": 1.2511726700000168,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2010446090000073,
+            "arrived_s": 1.200144905000002,
+            "sha256": "9a7638f63434bf3b217c7b823fcc09c422da6ea2037e612aafb1ac3d2a05388a",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501362599999993,
+        "emission_s": 1.3512361930000338,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4501180970000291,
+        "emission_s": 1.451071302999992,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4011923040000056,
+            "arrived_s": 1.4001346710000462,
+            "sha256": "08ee27ba1ed68e5774df656fb34ffcc937bb6a7d7d1c51b1116db2df12ca5677",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501264370000172,
+        "emission_s": 1.5532013600000028,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 9.98377799987793e-07
+  },
+  {
+    "case": 13,
+    "seed": 1300550006,
+    "sides": [
+      1,
+      0
+    ],
+    "sensor": [
+      1,
+      1
+    ],
+    "marks": [
+      3,
+      3
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.05015663400001813,
+        "emission_s": 0.05104023300003746,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.008497384000065722,
+            "arrived_s": 0.00011823300002333781,
+            "sha256": "5e4cae639b2c81e933dd982722d819fd74797c17275038e47eae1c96331fe72e",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15154418800005942,
+        "emission_s": 0.15254393300006086,
+        "input": [],
+        "state": "WAIT",
+        "cache": 8
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.25097830200002136,
+        "emission_s": 0.2519166190000419,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.22521723600004862,
+            "arrived_s": 0.210445504000063,
+            "sha256": "853a98e7781e98c24a0a3df8707cc8987867f9c7b2025be00cd5ac6ab4fcd8ba",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 14
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501010020000308,
+        "emission_s": 0.35135876800006827,
+        "input": [
+          {
+            "source_tick": 3,
+            "kind": "sensor",
+            "ready_s": 0.3056555080000294,
+            "arrived_s": 0.300906694000048,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.45011056900005997,
+        "emission_s": 0.451080753000042,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.403876930000024,
+            "arrived_s": 0.40127301900002976,
+            "sha256": "e72ed2cfd549e74d5e25ebc575f14392ef51be7fb39a546f60440fc503f4d3b2",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501195470000653,
+        "emission_s": 0.5516761600000564,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501133990000199,
+        "emission_s": 0.6511191170000643,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6010569460000283,
+            "arrived_s": 0.6001430350000305,
+            "sha256": "74c49ca522df6f9340467306dcf11aa703b9e1c31b1d0dafc1ac11a85f6a6265",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501106150000396,
+        "emission_s": 0.7512532060000581,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501111750000518,
+        "emission_s": 0.8508985850000386,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8023819120000439,
+            "arrived_s": 0.8001396350000505,
+            "sha256": "59fda778bdaff23b8357e6da62fc97673ed3b271702da0b577fd1317dce3544e",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9504295850000517,
+        "emission_s": 0.9523775260000207,
+        "input": [],
+        "state": "WAIT",
+        "cache": 41
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.0501323620000562,
+        "emission_s": 1.0526586200000452,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0029100610000228,
+            "arrived_s": 1.00016985700006,
+            "sha256": "a1fe82f73dde5287a926ce66ac0da278ae1acc7dba60d77ece85a14426b98f4a",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 47
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501137670000503,
+        "emission_s": 1.151179915000057,
+        "input": [
+          {
+            "source_tick": 11,
+            "kind": "sensor",
+            "ready_s": 1.1016900260000284,
+            "arrived_s": 1.1013110910000137,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.250095993000059,
+        "emission_s": 1.251475059000029,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.203759835000028,
+            "arrived_s": 1.2001974420000465,
+            "sha256": "9a7638f63434bf3b217c7b823fcc09c422da6ea2037e612aafb1ac3d2a05388a",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3502348680000296,
+        "emission_s": 1.351087006000057,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4500874710000176,
+        "emission_s": 1.4509484320000183,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.408755814000017,
+            "arrived_s": 1.4001348950000647,
+            "sha256": "08ee27ba1ed68e5774df656fb34ffcc937bb6a7d7d1c51b1116db2df12ca5677",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501126900000486,
+        "emission_s": 1.5511630420000415,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 2.9802322387695312e-06
+  },
+  {
+    "case": 14,
+    "seed": 1300550007,
+    "sides": [
+      0,
+      1
+    ],
+    "sensor": [
+      1,
+      1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "MEM_L",
+      "CLICK_L",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.050108375000036176,
+        "emission_s": 0.050853476000042974,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.009578083000008064,
+            "arrived_s": 0.00012105900003689385,
+            "sha256": "2a12e15edaddf67fa3d784a31bc9bcc988c87c6330856f60bec1e12b8637f99f",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15015418900003397,
+        "emission_s": 0.15092637300006118,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10366643200001135,
+            "arrived_s": 0.1015150500000459,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501033660000189,
+        "emission_s": 0.25125703400004795,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.20151176200005239,
+            "arrived_s": 0.2001481620000618,
+            "sha256": "e2c7f4431353eb52154962723a41830a29d9fceb03a4835e56254ab6bc95c1ed",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3501447900000585,
+        "emission_s": 0.35127538900002264,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500999450000336,
+        "emission_s": 0.45099955700004557,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.4025982630000158,
+            "arrived_s": 0.4001463750000198,
+            "sha256": "7d0adb6bb6e772235dac9e2e909e96cf1496236286bd79cb3fa53e5eada19a91",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_L",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501126240000076,
+        "emission_s": 0.5510111000000393,
+        "input": [],
+        "state": "MEM_L",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501134000000093,
+        "emission_s": 0.6510685290000424,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009113800000137,
+            "arrived_s": 0.6001092740000331,
+            "sha256": "a029cea9bf0fa8cc65a9fdd4bda6d1b4b6ad6e03431fe0f60b664b664c20fa9d",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_L",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.750095803000022,
+        "emission_s": 0.7508707030000323,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501016670000467,
+        "emission_s": 0.8509831760000566,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.801017899000044,
+            "arrived_s": 0.8001137280000421,
+            "sha256": "d3c12dd79994b47d6e730a78869c482814444f0006ad64c0edb59b5deba5b452",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9501007630000231,
+        "emission_s": 0.951039144000049,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.900619243000051,
+            "arrived_s": 0.9001303110000549,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.050174681000044,
+        "emission_s": 1.052491772000053,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0201592340000616,
+            "arrived_s": 1.0001066400000127,
+            "sha256": "47baf4d81397094bcafb061587c0c068a8d5ffca8afa07d0ebcd425787a2316c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.1501033820000544,
+        "emission_s": 1.1510402040000258,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2501184980000062,
+        "emission_s": 1.2510906100000625,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2073212410000451,
+            "arrived_s": 1.2001292320000516,
+            "sha256": "e2bc75333d924e8c5e9aea8304619511bae388d55d2041a95509709be109f8e7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.3501414290000184,
+        "emission_s": 1.3545592470000543,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.451182673000062,
+        "emission_s": 1.4870974330000308,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4075813400000357,
+            "arrived_s": 1.4001231610000104,
+            "sha256": "54dcc242b3815d250f0b57092f8887c715a93bfc659a45ae01999f2ad370e5ed",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.550131863000047,
+        "emission_s": 1.5508582190000197,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 1.6689300537109375e-06
+  },
+  {
+    "case": 15,
+    "seed": 1300550007,
+    "sides": [
+      1,
+      1
+    ],
+    "sensor": [
+      1,
+      1
+    ],
+    "marks": [
+      1,
+      1
+    ],
+    "expected": [
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT",
+      "WAIT",
+      "WAIT",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "MEM_R",
+      "CLICK_R",
+      "WAIT"
+    ],
+    "trace": [
+      {
+        "tick": 0,
+        "decision_s": 0.050137243999984094,
+        "emission_s": 0.05079526999998052,
+        "input": [
+          {
+            "source_tick": 0,
+            "kind": "frame",
+            "ready_s": 0.013613625000004959,
+            "arrived_s": 0.0003842670000153703,
+            "sha256": "2a12e15edaddf67fa3d784a31bc9bcc988c87c6330856f60bec1e12b8637f99f",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 6
+      },
+      {
+        "tick": 1,
+        "decision_s": 0.15012825600001634,
+        "emission_s": 0.1508423710000102,
+        "input": [
+          {
+            "source_tick": 1,
+            "kind": "sensor",
+            "ready_s": 0.10139557799999466,
+            "arrived_s": 0.10011548799997172,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 9
+      },
+      {
+        "tick": 2,
+        "decision_s": 0.2501702449999925,
+        "emission_s": 0.2508714379999901,
+        "input": [
+          {
+            "source_tick": 2,
+            "kind": "frame",
+            "ready_s": 0.203849095999999,
+            "arrived_s": 0.20010135899997294,
+            "sha256": "7d0adb6bb6e772235dac9e2e909e96cf1496236286bd79cb3fa53e5eada19a91",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 15
+      },
+      {
+        "tick": 3,
+        "decision_s": 0.3500998060000029,
+        "emission_s": 0.35086403899998686,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 17
+      },
+      {
+        "tick": 4,
+        "decision_s": 0.4500993180000137,
+        "emission_s": 0.45081356599996525,
+        "input": [
+          {
+            "source_tick": 4,
+            "kind": "frame",
+            "ready_s": 0.40097299699999667,
+            "arrived_s": 0.4001012179999748,
+            "sha256": "e2c7f4431353eb52154962723a41830a29d9fceb03a4835e56254ab6bc95c1ed",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 23
+      },
+      {
+        "tick": 5,
+        "decision_s": 0.5501006399999824,
+        "emission_s": 0.5510057170000096,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 25
+      },
+      {
+        "tick": 6,
+        "decision_s": 0.6501024949999987,
+        "emission_s": 0.6510405029999902,
+        "input": [
+          {
+            "source_tick": 6,
+            "kind": "frame",
+            "ready_s": 0.6009715050000182,
+            "arrived_s": 0.6001035059999822,
+            "sha256": "a029cea9bf0fa8cc65a9fdd4bda6d1b4b6ad6e03431fe0f60b664b664c20fa9d",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 31
+      },
+      {
+        "tick": 7,
+        "decision_s": 0.7501681769999777,
+        "emission_s": 0.7511255109999979,
+        "input": [],
+        "state": "WAIT",
+        "cache": 33
+      },
+      {
+        "tick": 8,
+        "decision_s": 0.8501177339999799,
+        "emission_s": 0.8510823880000089,
+        "input": [
+          {
+            "source_tick": 8,
+            "kind": "frame",
+            "ready_s": 0.8011763899999664,
+            "arrived_s": 0.8001176120000082,
+            "sha256": "d3c12dd79994b47d6e730a78869c482814444f0006ad64c0edb59b5deba5b452",
+            "blocks": 4
+          }
+        ],
+        "state": "WAIT",
+        "cache": 39
+      },
+      {
+        "tick": 9,
+        "decision_s": 0.9500612530000012,
+        "emission_s": 0.9508050999999682,
+        "input": [
+          {
+            "source_tick": 9,
+            "kind": "sensor",
+            "ready_s": 0.9011707519999845,
+            "arrived_s": 0.900164894999989,
+            "sha256": null,
+            "blocks": 1
+          }
+        ],
+        "state": "WAIT",
+        "cache": 42
+      },
+      {
+        "tick": 10,
+        "decision_s": 1.050498872999981,
+        "emission_s": 1.05759799599997,
+        "input": [
+          {
+            "source_tick": 10,
+            "kind": "frame",
+            "ready_s": 1.0022239169999807,
+            "arrived_s": 1.0001424729999826,
+            "sha256": "47baf4d81397094bcafb061587c0c068a8d5ffca8afa07d0ebcd425787a2316c",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 48
+      },
+      {
+        "tick": 11,
+        "decision_s": 1.201139507999983,
+        "emission_s": 1.2052871019999998,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 50
+      },
+      {
+        "tick": 12,
+        "decision_s": 1.2509389189999638,
+        "emission_s": 1.2520724780000023,
+        "input": [
+          {
+            "source_tick": 12,
+            "kind": "frame",
+            "ready_s": 1.2057629269999666,
+            "arrived_s": 1.201622427000018,
+            "sha256": "e2bc75333d924e8c5e9aea8304619511bae388d55d2041a95509709be109f8e7",
+            "blocks": 4
+          }
+        ],
+        "state": "MEM_R",
+        "cache": 56
+      },
+      {
+        "tick": 13,
+        "decision_s": 1.350101928000015,
+        "emission_s": 1.35088882499997,
+        "input": [],
+        "state": "MEM_R",
+        "cache": 58
+      },
+      {
+        "tick": 14,
+        "decision_s": 1.4500560000000178,
+        "emission_s": 1.451208390999966,
+        "input": [
+          {
+            "source_tick": 14,
+            "kind": "frame",
+            "ready_s": 1.4010334509999893,
+            "arrived_s": 1.4001272419999964,
+            "sha256": "54dcc242b3815d250f0b57092f8887c715a93bfc659a45ae01999f2ad370e5ed",
+            "blocks": 4
+          }
+        ],
+        "state": "CLICK_R",
+        "cache": 64
+      },
+      {
+        "tick": 15,
+        "decision_s": 1.5501131670000063,
+        "emission_s": 1.5511894159999997,
+        "input": [],
+        "state": "WAIT",
+        "cache": 66
+      }
+    ],
+    "controls": {
+      "live": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "swap_frames": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "MEM_L",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "flip_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_L",
+          "WAIT"
+        ]
+      },
+      "drop_sensor": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      },
+      "latest_gate": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "CLICK_R",
+          "WAIT"
+        ]
+      },
+      "drop_cue": {
+        "predicted": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ],
+        "expected": [
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "WAIT",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "MEM_R",
+          "WAIT",
+          "WAIT"
+        ]
+      }
+    },
+    "delta": 2.9802322387695312e-06
+  }
+]
