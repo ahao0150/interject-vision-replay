@@ -4,6 +4,20 @@ CPU-only proof of concept: a tiny causal vision transformer emits an action, rec
 
 一个可跑在 CPU 上的独立参考实现：让小型视觉 Transformer 先输出动作，再把模拟器因该动作放出的画面接入原来的解码缓存。不是 Skydive 的内部实现，不依赖任何商业 API，不控制真实桌面。
 
+## 《让画面插个话》：1 分 45 秒看懂这个实验
+
+[![《让画面插个话》视频封面，点击下载 MP4](docs/interject-cover.jpg)](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4)
+
+[下载介绍视频（MP4）](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4) · 普通话旁白，内嵌字幕。
+
+## 从文字插话到视觉插话
+
+这个猜想来自旧仓库 [Interject（插话）](https://github.com/ahao0150/interject)（[中文说明](https://github.com/ahao0150/interject/blob/master/README.zh-CN.md)）。旧原型让用户在模型还在写的时候提交一段文字，等到句子边界再追加到当前解码序列，复用已计算的 KV 前缀。
+
+新实验换掉的是输入：模型先输出动作，模拟器再送来动作后的画面。我们想验证的是，能不能沿着同一条解码序列接收新视觉信息，并据此改变下一步动作。小模型在合成任务上做到了；连续视频、真实桌面与延迟收益还没有验证。
+
+*This builds on [Interject](https://github.com/ahao0150/interject), a text interruption prototype that appends input during generation while reusing the cached prefix. This benchmark tests action-conditioned visual input instead of user text.*
+
 ## Run
 
 Python 3.10–3.12。使用 PyTorch 2.6 CPU、NumPy、Pillow：
