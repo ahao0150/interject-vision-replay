@@ -1,0 +1,1673 @@
+{
+  "summary": {
+    "params": 54822,
+    "requested": 20,
+    "actual_open": 20,
+    "by_mode": {
+      "live": {
+        "n": 40,
+        "exact": 40,
+        "binary": 40
+      },
+      "no_frame": {
+        "n": 40,
+        "exact": 20,
+        "binary": 20
+      },
+      "stale": {
+        "n": 40,
+        "exact": 20,
+        "binary": 20
+      },
+      "opposite": {
+        "n": 40,
+        "exact": 0,
+        "binary": 0
+      }
+    },
+    "live_counterfactual_pairs_flip": 20,
+    "max_logit_difference_vs_full": 1.430511474609375e-06
+  },
+  "rows": [
+    {
+      "trial": 0,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5962529999123944,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 0,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.7296860001133609
+    },
+    {
+      "trial": 0,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.388105999922118
+    },
+    {
+      "trial": 0,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.1008659998879011
+    },
+    {
+      "trial": 0,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.4289069999904314,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 0,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.6523150000248279
+    },
+    {
+      "trial": 0,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6129319999672589
+    },
+    {
+      "trial": 0,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5713670000204729
+    },
+    {
+      "trial": 1,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5620859999453387,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 1,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.32177600019167585
+    },
+    {
+      "trial": 1,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.37350399998103967
+    },
+    {
+      "trial": 1,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4877650001162692
+    },
+    {
+      "trial": 1,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3513189999466704,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 1,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.7895199998984026
+    },
+    {
+      "trial": 1,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5563470001561654
+    },
+    {
+      "trial": 1,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3700000002027082
+    },
+    {
+      "trial": 2,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.40514500005883747,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 2,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.26959700016959687
+    },
+    {
+      "trial": 2,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.31541700013804075
+    },
+    {
+      "trial": 2,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6432390000554733
+    },
+    {
+      "trial": 2,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.332556999865119,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 2,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2194070000314241
+    },
+    {
+      "trial": 2,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.42451900003470655
+    },
+    {
+      "trial": 2,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.35862800018549024
+    },
+    {
+      "trial": 3,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3275579999808542,
+      "max_logit_difference_vs_full": 0.0
+    },
+    {
+      "trial": 3,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.20275799988667131
+    },
+    {
+      "trial": 3,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5487610001182475
+    },
+    {
+      "trial": 3,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4649200000130804
+    },
+    {
+      "trial": 3,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3529809998781275,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 3,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2037659999132302
+    },
+    {
+      "trial": 3,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.42444800010343897
+    },
+    {
+      "trial": 3,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2930679997916741
+    },
+    {
+      "trial": 4,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.8392969998330955,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 4,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.20030399991810555
+    },
+    {
+      "trial": 4,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.7156649999160436
+    },
+    {
+      "trial": 4,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.1607789999743545
+    },
+    {
+      "trial": 4,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.7819310001195845,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 4,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.21386099979281425
+    },
+    {
+      "trial": 4,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2951419999135396
+    },
+    {
+      "trial": 4,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.430090999998356
+    },
+    {
+      "trial": 5,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.49808900007519696,
+      "max_logit_difference_vs_full": 0.0
+    },
+    {
+      "trial": 5,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.3446489999987534
+    },
+    {
+      "trial": 5,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.37714600011895527
+    },
+    {
+      "trial": 5,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.9566740000082063
+    },
+    {
+      "trial": 5,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2943659999345982,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 5,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2944269999716198
+    },
+    {
+      "trial": 5,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4062360001171328
+    },
+    {
+      "trial": 5,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4340109999247943
+    },
+    {
+      "trial": 6,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.32752600009189337,
+      "max_logit_difference_vs_full": 1.430511474609375e-06
+    },
+    {
+      "trial": 6,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.21169000001464156
+    },
+    {
+      "trial": 6,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.38413799984482466
+    },
+    {
+      "trial": 6,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.442687000031583
+    },
+    {
+      "trial": 6,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3825169999345235,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 6,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.1976690000446979
+    },
+    {
+      "trial": 6,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3092779998041806
+    },
+    {
+      "trial": 6,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.991812999927788
+    },
+    {
+      "trial": 7,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4496740000377031,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 7,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.24706699991838832
+    },
+    {
+      "trial": 7,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.29190999998718326
+    },
+    {
+      "trial": 7,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.640897000039331
+    },
+    {
+      "trial": 7,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.27248900005361065,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 7,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.20470499998737068
+    },
+    {
+      "trial": 7,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2819850001287705
+    },
+    {
+      "trial": 7,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3263520000018616
+    },
+    {
+      "trial": 8,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2817739998590696,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 8,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.6720829999267153
+    },
+    {
+      "trial": 8,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3795170000557846
+    },
+    {
+      "trial": 8,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.339579999945272
+    },
+    {
+      "trial": 8,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3585950000797311,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 8,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.36698200005957915
+    },
+    {
+      "trial": 8,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.44472499985204195
+    },
+    {
+      "trial": 8,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6787250001707434
+    },
+    {
+      "trial": 9,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.7553730001745862,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 9,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.21169399997233995
+    },
+    {
+      "trial": 9,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.7043860000521818
+    },
+    {
+      "trial": 9,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6104420001520339
+    },
+    {
+      "trial": 9,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3306030000658211,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 9,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2571360000729328
+    },
+    {
+      "trial": 9,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.37334500007091265
+    },
+    {
+      "trial": 9,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.44504500010589254
+    },
+    {
+      "trial": 10,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2912729999025032,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 10,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.238709000086601
+    },
+    {
+      "trial": 10,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.27568100017560937
+    },
+    {
+      "trial": 10,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.43757599996752106
+    },
+    {
+      "trial": 10,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.27477399999042973,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 10,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.20775000007233757
+    },
+    {
+      "trial": 10,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5150280001089413
+    },
+    {
+      "trial": 10,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.32218899991676153
+    },
+    {
+      "trial": 11,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.50338300002295,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 11,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.19477699993331044
+    },
+    {
+      "trial": 11,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.427654999839433
+    },
+    {
+      "trial": 11,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.41208599986930494
+    },
+    {
+      "trial": 11,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4104930001176399,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 11,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.19820499983325135
+    },
+    {
+      "trial": 11,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.29485899995052023
+    },
+    {
+      "trial": 11,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.27217100000598293
+    },
+    {
+      "trial": 12,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4159809998327546,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 12,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.31986599992706033
+    },
+    {
+      "trial": 12,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.28874600002382067
+    },
+    {
+      "trial": 12,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.760442000000694
+    },
+    {
+      "trial": 12,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.31128899991017533,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 12,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2839710000444029
+    },
+    {
+      "trial": 12,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4114989999379759
+    },
+    {
+      "trial": 12,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.41275999979006883
+    },
+    {
+      "trial": 13,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6867729998702998,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 13,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.3680719999010762
+    },
+    {
+      "trial": 13,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4231150001032802
+    },
+    {
+      "trial": 13,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2878949999285396
+    },
+    {
+      "trial": 13,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.36714399993797997,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 13,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.3684970001813781
+    },
+    {
+      "trial": 13,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5038300000705931
+    },
+    {
+      "trial": 13,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.9253709999939019
+    },
+    {
+      "trial": 14,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.649180999971577,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 14,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.525766000009753
+    },
+    {
+      "trial": 14,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.904216999970231
+    },
+    {
+      "trial": 14,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.9047379999174154
+    },
+    {
+      "trial": 14,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4813759999251488,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 14,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.21567899989349826
+    },
+    {
+      "trial": 14,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3477699999621109
+    },
+    {
+      "trial": 14,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.43801800006804115
+    },
+    {
+      "trial": 15,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6932429998869338,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 15,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.6663659999048832
+    },
+    {
+      "trial": 15,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6304159999217518
+    },
+    {
+      "trial": 15,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.49559900003259827
+    },
+    {
+      "trial": 15,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.30491999996229424,
+      "max_logit_difference_vs_full": 1.430511474609375e-06
+    },
+    {
+      "trial": 15,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.22073199988881242
+    },
+    {
+      "trial": 15,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6233209999209066
+    },
+    {
+      "trial": 15,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6280310001329781
+    },
+    {
+      "trial": 16,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.32803700014483184,
+      "max_logit_difference_vs_full": 0.0
+    },
+    {
+      "trial": 16,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.21186499998293584
+    },
+    {
+      "trial": 16,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.41833499994936574
+    },
+    {
+      "trial": 16,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.38716400013072416
+    },
+    {
+      "trial": 16,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3701200000705285,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 16,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.22459699994215043
+    },
+    {
+      "trial": 16,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.6490389998816681
+    },
+    {
+      "trial": 16,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4055829999742855
+    },
+    {
+      "trial": 17,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 1.114664000169796,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 17,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.24304999988089548
+    },
+    {
+      "trial": 17,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.34330599987697497
+    },
+    {
+      "trial": 17,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.33655900006124284
+    },
+    {
+      "trial": 17,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5129779999606399,
+      "max_logit_difference_vs_full": 2.384185791015625e-07
+    },
+    {
+      "trial": 17,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.198828000065987
+    },
+    {
+      "trial": 17,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3569470000002184
+    },
+    {
+      "trial": 17,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2837739998540201
+    },
+    {
+      "trial": 18,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.30242200000429875,
+      "max_logit_difference_vs_full": 9.5367431640625e-07
+    },
+    {
+      "trial": 18,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.251012000035189
+    },
+    {
+      "trial": 18,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.28119799981141114
+    },
+    {
+      "trial": 18,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.36111899999013986
+    },
+    {
+      "trial": 18,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2821489999860205,
+      "max_logit_difference_vs_full": 1.1920928955078125e-07
+    },
+    {
+      "trial": 18,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2659950000634126
+    },
+    {
+      "trial": 18,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.42342799997641123
+    },
+    {
+      "trial": 18,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.4133209999963583
+    },
+    {
+      "trial": 19,
+      "mode": "live",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3286080000179936,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 19,
+      "mode": "no_frame",
+      "target": "L",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2029730001140706
+    },
+    {
+      "trial": 19,
+      "mode": "stale",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5290349999995669
+    },
+    {
+      "trial": 19,
+      "mode": "opposite",
+      "target": "L",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.3749239999706333
+    },
+    {
+      "trial": 19,
+      "mode": "live",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.2921769998920354,
+      "max_logit_difference_vs_full": 4.76837158203125e-07
+    },
+    {
+      "trial": 19,
+      "mode": "no_frame",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 27,
+      "prefill_ms": 0.2364550000493182
+    },
+    {
+      "trial": 19,
+      "mode": "stale",
+      "target": "R",
+      "prediction": "R",
+      "choice": "R",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.5233639999460138
+    },
+    {
+      "trial": 19,
+      "mode": "opposite",
+      "target": "R",
+      "prediction": "L",
+      "choice": "L",
+      "cache_before": 26,
+      "cache_after": 51,
+      "prefill_ms": 0.277385000117647
+    }
+  ]
+}
