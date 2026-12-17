@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Interject · WebRTC 回路</title>
+<style>body{background:#131c24;color:#edf8ff;font:16px system-ui;margin:2rem auto;padding:0 1rem;max-width:690px}canvas{width:min(100%,480px);height:auto;border-radius:12px;display:block;margin:1rem 0}button,select{font:inherit;padding:.45rem .65rem}pre{white-space:pre-wrap;color:#b6e5ff}</style>
+<h1>Interject · WebRTC 回路</h1><p>只使用合成画布和合成音频。不读屏、不录音、不控制桌面。</p>
+<label>服务端微批 <select id=batch><option selected>40</option><option>80</option><option>160</option></select> ms</label>
+<button id=start>运行测试</button><canvas id=cv width=320 height=240></canvas><pre id=out>就绪</pre>
+<script>
+const canvas=document.querySelector('#cv'), ctx=canvas.getContext('2d');
+const out=document.querySelector('#out'), button=document.querySelector('#start');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const spots=[[80,80],[240,80],[80,160],[240,160]];
+const fixture=[[0,1],[3,2],[2,0],[1,1],[3,1],[0,2],[1,0],[2,2],[0,1],[2,2],[3,0],[1,1]];
+let rev=0, target=0, lastAction=null, result='待命';
+function draw(){
+ ctx.fillStyle='#152831'; ctx.fillRect(0,0,320,240);
+ const bits=[1,0,...Array.from({length:4},(_,i)=>(rev>>i)&1),target&1,(target>>1)&1];
+ bits.forEach((v,i)=>{ctx.fillStyle=v?'#fff':'#000';ctx.fillRect(12+i*30,8,20,20)});
+ spots.forEach(([x,y],i)=>{ctx.fillStyle=i===target?'#8cefc9':'#405263';
+ ctx.beginPath();ctx.arc(x,y,23,0,Math.PI*2);ctx.fill()});
+ if(lastAction?.type==='click'){
+  ctx.strokeStyle='#ffdd95';ctx.lineWidth=4;
+  ctx.beginPath();ctx.arc(lastAction.x,lastAction.y,31,0,Math.PI*2);ctx.stroke();
+ }else if(lastAction?.type==='key'){
+  ctx.fillStyle='#ffdd95';ctx.fillRect(245,202,60,16);
+  ctx.fillStyle='#152831';ctx.fillText('↵ Enter',251,215);
+ }
+ ctx.font='15px system-ui';ctx.fillStyle='#fff';ctx.fillText('画面 '+rev+' / '+result,18,224);
+}
+draw();
+async function run({batch=80,injectTest=false}={}) {
+ const pc=new RTCPeerConnection({iceServers:[]}), audio=new AudioContext();
+ let canvasMutations=0;
+ const journal=[], rejected={stale:0, duplicate:0, invalid:0}, started={};
+ let ack=new Set(), id, timer, stream;
+ let current=0; rev=0; target=0; result='等待连接'; draw();
+ const dest=audio.createMediaStreamDestination();
+ const osc=audio.createOscillator(), gain=audio.createGain();
+ gain.gain.value=.23; osc.frequency.value=400; osc.connect(gain).connect(dest);osc.start();
+ const ch=pc.createDataChannel('actions',{ordered:true});
+ ch.onmessage=({data})=>{
+  let a;try{a=JSON.parse(data)}catch{rejected.invalid++;return}
+  if(!a||!Number.isInteger(a.rev)||a.rev<1||a.rev>fixture.length||
+    !((a.type==='click'&&Object.keys(a).length===4&&spots.some(([x,y])=>x===a.x&&y===a.y))||
+      (a.type==='key'&&Object.keys(a).length===3&&a.key==='Enter'))){rejected.invalid++;return}
+  if(a.rev!==current){rejected.stale++;return}
+  if(ack.has(a.rev)){rejected.duplicate++;return}
+  ack.add(a.rev);
+  const actual=a.type==='click'?spots.findIndex(([x,y])=>x===a.x&&y===a.y):a.key;
+  journal.push({rev:a.rev,type:a.type,actual,ms:Math.round(performance.now()-started[a.rev])});
+  const sample=a.type==='click'?[a.x+31,a.y]:[246,203];
+  const before=ctx.getImageData(...sample,1,1).data.join(',');
+  lastAction=a;result=a.type==='click'?'点击 '+actual:'按 Enter'; draw(); // Test canvas only
+  if(ctx.getImageData(...sample,1,1).data.join(',')!==before)canvasMutations++;
+ };
+ try {
+  await audio.resume();
+  stream=canvas.captureStream(30);
+  const [v]=stream.getVideoTracks();
+  pc.addTransceiver(v,{direction:'sendonly'});
+  pc.addTransceiver(dest.stream.getAudioTracks()[0],{direction:'sendonly'});
+  timer=setInterval(draw,1000/30);
+  await pc.setLocalDescription(await pc.createOffer());
+  for(let i=0;pc.iceGatheringState!=='complete'&&i<120;i++)await sleep(30);
+  if(pc.iceGatheringState!=='complete')throw Error('ICE gathering timeout: use the native smoke test or try local Chrome/Edge');
+  const answer=await fetch('/offer',{method:'POST',headers:{'content-type':'application/json'},
+   body:JSON.stringify({sdp:pc.localDescription.sdp,type:'offer',batch,injectTest})});
+  if(!answer.ok)throw Error('Offer failed with '+answer.status);
+  const remote=await answer.json(); id=remote.id;
+  await pc.setRemoteDescription({sdp:remote.sdp,type:remote.type});
+  for(let i=0;ch.readyState!=='open'&&i<200;i++)await sleep(30);
+  if(ch.readyState!=='open')throw Error('Actions channel did not open');
+  await sleep(400);
+  for(const [i,[spot,command]] of fixture.entries()){
+   current=rev=i+1;target=spot;lastAction=null;result='等待动作';
+   started[rev]=performance.now();draw();
+   // Hold a no-action frequency during transition, then emit the gate tone.
+   osc.frequency.setValueAtTime(400 + (rev%2)*600,audio.currentTime);
+   osc.frequency.setValueAtTime(400 + ((rev%2)*4+command)*150,audio.currentTime+.09);
+   await sleep(650);
+  }
+  const stats=await (await fetch('/stats/'+id)).json();
+  const expected=fixture.flatMap(([spot,c],i)=>!c||injectTest&&i===1?[]:
+   [{rev:i+1,type:c===1?'click':'key',actual:c===1?spot:'Enter'}]);
+  const exact=expected.length===journal.length&&expected.every((e,i)=>
+   e.rev===journal[i].rev&&e.type===journal[i].type&&e.actual===journal[i].actual);
+  return {batch,injectTest,exact,expected:expected.length,journal,canvasMutations,rejected,stats};
+ } finally {
+  clearInterval(timer);stream?.getTracks().forEach(t=>t.stop());osc.stop();pc.close();
+  await audio.close();
+  if(id)await fetch('/end/'+id,{method:'POST'}).catch(()=>{});
+ }
+}
+window.runFixture=run;
+button.onclick=async()=>{
+ button.disabled=true;out.textContent='运行中，约 9 秒…';
+ try{out.textContent=JSON.stringify(await run({batch:+document.querySelector('#batch').value}),null,2)}
+ catch(e){out.textContent=String(e)}finally{button.disabled=false}
+};
+</script>

@@ -1,0 +1,317 @@
+[
+  {
+    "batch": 40,
+    "injectTest": false,
+    "exact": true,
+    "expected": 9,
+    "journal": [
+      {
+        "rev": 1,
+        "type": "click",
+        "actual": 0,
+        "ms": 232
+      },
+      {
+        "rev": 2,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 253
+      },
+      {
+        "rev": 4,
+        "type": "click",
+        "actual": 1,
+        "ms": 227
+      },
+      {
+        "rev": 5,
+        "type": "click",
+        "actual": 3,
+        "ms": 242
+      },
+      {
+        "rev": 6,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 222
+      },
+      {
+        "rev": 8,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 283
+      },
+      {
+        "rev": 9,
+        "type": "click",
+        "actual": 0,
+        "ms": 229
+      },
+      {
+        "rev": 10,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 238
+      },
+      {
+        "rev": 12,
+        "type": "click",
+        "actual": 1,
+        "ms": 232
+      }
+    ],
+    "canvasMutations": 9,
+    "rejected": {
+      "stale": 0,
+      "duplicate": 0,
+      "invalid": 0
+    },
+    "stats": {
+      "video_rx": 241,
+      "video_insert": 240,
+      "batches": 184,
+      "audio_rx": 400,
+      "audio_insert": 398,
+      "actions_sent": 9,
+      "queue_ms_p50": 22.5,
+      "queue_ms_p95": 40.3,
+      "history_items": 128
+    },
+    "median_ms": 232
+  },
+  {
+    "batch": 80,
+    "injectTest": false,
+    "exact": true,
+    "expected": 9,
+    "journal": [
+      {
+        "rev": 1,
+        "type": "click",
+        "actual": 0,
+        "ms": 235
+      },
+      {
+        "rev": 2,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 259
+      },
+      {
+        "rev": 4,
+        "type": "click",
+        "actual": 1,
+        "ms": 251
+      },
+      {
+        "rev": 5,
+        "type": "click",
+        "actual": 3,
+        "ms": 290
+      },
+      {
+        "rev": 6,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 234
+      },
+      {
+        "rev": 8,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 371
+      },
+      {
+        "rev": 9,
+        "type": "click",
+        "actual": 0,
+        "ms": 228
+      },
+      {
+        "rev": 10,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 275
+      },
+      {
+        "rev": 12,
+        "type": "click",
+        "actual": 1,
+        "ms": 300
+      }
+    ],
+    "canvasMutations": 9,
+    "rejected": {
+      "stale": 0,
+      "duplicate": 0,
+      "invalid": 0
+    },
+    "stats": {
+      "video_rx": 203,
+      "video_insert": 202,
+      "batches": 93,
+      "audio_rx": 393,
+      "audio_insert": 392,
+      "actions_sent": 9,
+      "queue_ms_p50": 46.4,
+      "queue_ms_p95": 80.7,
+      "history_items": 128
+    },
+    "median_ms": 259
+  },
+  {
+    "batch": 160,
+    "injectTest": false,
+    "exact": true,
+    "expected": 9,
+    "journal": [
+      {
+        "rev": 1,
+        "type": "click",
+        "actual": 0,
+        "ms": 234
+      },
+      {
+        "rev": 2,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 269
+      },
+      {
+        "rev": 4,
+        "type": "click",
+        "actual": 1,
+        "ms": 272
+      },
+      {
+        "rev": 5,
+        "type": "click",
+        "actual": 3,
+        "ms": 353
+      },
+      {
+        "rev": 6,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 308
+      },
+      {
+        "rev": 8,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 252
+      },
+      {
+        "rev": 9,
+        "type": "click",
+        "actual": 0,
+        "ms": 286
+      },
+      {
+        "rev": 10,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 321
+      },
+      {
+        "rev": 12,
+        "type": "click",
+        "actual": 1,
+        "ms": 281
+      }
+    ],
+    "canvasMutations": 9,
+    "rejected": {
+      "stale": 0,
+      "duplicate": 0,
+      "invalid": 0
+    },
+    "stats": {
+      "video_rx": 212,
+      "audio_rx": 399,
+      "audio_insert": 397,
+      "video_insert": 211,
+      "batches": 46,
+      "actions_sent": 9,
+      "queue_ms_p50": 91.6,
+      "queue_ms_p95": 159.4,
+      "history_items": 128
+    },
+    "median_ms": 281
+  },
+  {
+    "batch": 80,
+    "injectTest": true,
+    "exact": true,
+    "expected": 8,
+    "journal": [
+      {
+        "rev": 1,
+        "type": "click",
+        "actual": 0,
+        "ms": 236
+      },
+      {
+        "rev": 4,
+        "type": "click",
+        "actual": 1,
+        "ms": 303
+      },
+      {
+        "rev": 5,
+        "type": "click",
+        "actual": 3,
+        "ms": 307
+      },
+      {
+        "rev": 6,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 268
+      },
+      {
+        "rev": 8,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 279
+      },
+      {
+        "rev": 9,
+        "type": "click",
+        "actual": 0,
+        "ms": 232
+      },
+      {
+        "rev": 10,
+        "type": "key",
+        "actual": "Enter",
+        "ms": 260
+      },
+      {
+        "rev": 12,
+        "type": "click",
+        "actual": 1,
+        "ms": 273
+      }
+    ],
+    "canvasMutations": 8,
+    "rejected": {
+      "stale": 1,
+      "duplicate": 1,
+      "invalid": 1
+    },
+    "stats": {
+      "video_rx": 197,
+      "video_insert": 196,
+      "batches": 93,
+      "audio_rx": 400,
+      "audio_insert": 398,
+      "actions_sent": 9,
+      "test_messages_sent": 2,
+      "queue_ms_p50": 44.9,
+      "queue_ms_p95": 80,
+      "history_items": 128
+    },
+    "median_ms": 270.5
+  }
+]

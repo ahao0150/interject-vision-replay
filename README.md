@@ -4,6 +4,16 @@ CPU-only proof of concept: a tiny causal vision transformer emits an action, rec
 
 一个可跑在 CPU 上的独立参考实现：让小型视觉 Transformer 先输出动作，再把模拟器因该动作放出的画面接入原来的解码缓存。不是 Skydive 的内部实现，不依赖任何商业 API，不控制真实桌面。
 
+## V3：真实 WebRTC 音视频与画布指令闭环
+
+[查看 MVP 源码、运行步骤和测试日志](experiments/webrtc-canvas-mvp/)
+
+画布视频和合成音频分轨上行，服务端解码后分批送给可替换 Agent，独立 DataChannel 把点击和 Enter 送回测试画布。实测 Chromium 三档累计 **27/27** 个正常动作正确并改变画布像素。故障注入中，过期、重复和非法指令均被拒绝；无浏览器测试还验证了缺任一轨时不会出动作。
+
+本版默认使用确定性测试 Agent，不采集桌面或麦克风，不接真实模型或在线 KV。社区可通过 `--agent 模块:类` 替换 Agent，无需重写传输层。
+
+*V3 ships a real WebRTC loopback with separate video and audio tracks, decoded media batches, and a canvas-only action channel. An interchangeable agent interface is provided; the default is a deterministic fixture, not a deployed model.*
+
 ## V1 视频：《让画面插个话》
 
 [![《让画面插个话》视频封面，点击下载 MP4](docs/interject-cover.jpg)](https://raw.githubusercontent.com/ahao0150/interject-vision-replay/main/docs/interject-vision-replay.mp4)
